@@ -1,0 +1,126 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+html,
+body {
+  height: 100%;
+  width: 100%;
+}
+
+main {
+  width: 100%;
+  height: 100%;
+  padding: 15px;
+}
+
+.container {
+  width: 100%;
+  height: 90%;
+  display: flex;
+
+  border-radius: 15px;
+
+  overflow: hidden;
+  position: relative;
+  
+}
+
+.container .pikka img{
+    width: 82%;
+    position: absolute;
+    top: 8%;
+    left: 22%;
+    z-index: 999;
+}
+
+.container .left {
+  display: flex;
+  flex-direction: column;
+  
+
+  width: 60%;
+  padding-inline: 5rem;
+  padding-block: 2rem;
+
+  background-color: #fbc60c;
+  position: relative;
+}
+
+
+.container .left .logo {
+  width: 18%;
+}
+
+.container .left .logo img {
+  width: 100%;
+}
+
+.container .left .text{
+    display: flex;
+    flex-direction: column;
+    margin-top: 5rem;
+}
+
+.container .left .text h3{
+    font-size: 1.5rem;
+    font-weight: 500;
+    letter-spacing: 0.5rem;
+}
+
+.container .left .text h1{
+    font-size: 8rem;
+    font-weight: 700;
+
+}
+
+.container .left .text p{
+    font-size: 1.4rem;
+    line-height: 1.5;
+    
+    width: 70%;
+}
+
+.container .left .text h4{
+    margin-top: 1rem;
+    letter-spacing: 0.2rem;
+    font-size: 1.5rem;
+}
+
+.container .left > img {
+  position: absolute;
+  overflow: hidden;
+  bottom: -10%;
+  width: 20%;
+  opacity: 0.3;
+}
+
+.container .right {
+  width: 40%;
+
+  display: flex;
+  flex-direction: column;
+  align-items: flex-end;
+  padding-right: 2rem;
+  gap: 8rem;
+  padding-top: 2rem;
+
+  background-color: #fbe8b5;
+}
+
+
+.container .right .top i{
+    font-size: 2.5rem;
+}
+
+.container .right .dots-box p{
+    font-size: 1.8rem;
+}
+.container .right .dots-box .yellow{
+    color:#FBC412;
+}
+
+
+
+
